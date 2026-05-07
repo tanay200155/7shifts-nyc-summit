@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NYC Summit Engine — UI Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-faint: #888;
+  --paper: #faf8f5;
+  --paper-deep: #f0ece4;
+  --line: #d8d2c8;
+  --line-soft: #e6e1d6;
+  --accent-acquire: #c2410c;
+  --accent-expand: #1e6091;
+  --accent-advocate: #4a2545;
+  --good: #1d7a4f;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+  font-size: 14px;
+  padding: 32px 48px 64px;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+.masthead {
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+}
+.brand {
+  font-family: 'Fraunces', serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+h1 {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 38px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+h1 em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--ink-faint);
+  text-align: right;
+  line-height: 1.7;
+}
+
+/* ---------- Top metrics strip ---------- */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 32px;
+}
+.metric {
+  padding: 20px 24px;
+  border-right: 1px solid var(--line);
+}
+.metric:last-child { border-right: none; }
+.metric-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 6px;
+}
+.metric-value {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.metric-target {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--good);
+  margin-top: 4px;
+}
+
+/* ---------- Two-column layout ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 40px;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  border-right: 1px solid var(--line);
+  padding-right: 32px;
+}
+.sidebar h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.filter-group {
+  margin-bottom: 24px;
+}
+.filter-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 8px;
+}
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+}
+.chip.on {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.slider-track {
+  height: 2px;
+  background: var(--line);
+  position: relative;
+  margin: 14px 0;
+}
+.slider-fill {
+  position: absolute;
+  height: 2px;
+  background: var(--ink);
+  left: 0;
+  width: 35%;
+}
+.slider-thumb {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  left: 35%;
+}
+.slider-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+}
+.target-mix {
+  display: grid;
+  gap: 6px;
+}
+.target-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  padding: 6px 8px;
+  background: var(--paper-deep);
+  border-radius: 4px;
+}
+.target-row b {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+}
+
+/* ---------- Card list ---------- */
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.tab {
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-faint);
+  border-bottom: 2px solid transparent;
+  cursor: default;
+}
+.tab.active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+.tab-count {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  margin-left: 6px;
+  color: var(--ink-faint);
+}
+
+.card {
+  border: 1px solid var(--line);
+  background: white;
+  margin-bottom: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+.card-left {
+  padding: 22px 26px;
+  border-right: 1px solid var(--line-soft);
+}
+.card-right {
+  padding: 22px 26px;
+  background: var(--paper-deep);
+}
+
+.segment-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  color: white;
+}
+.tag-acquire { background: var(--accent-acquire); }
+.tag-expand { background: var(--accent-expand); }
+.tag-advocate { background: var(--accent-advocate); }
+
+.company-name {
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.score-line {
+  display: flex;
+  gap: 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--ink-faint);
+  margin-bottom: 18px;
+}
+.score-line .num {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+}
+.why-list li {
+  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line-soft);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.why-list li:last-child { border-bottom: none; }
+.why-key {
+  color: var(--ink-faint);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  align-self: center;
+}
+.why-val { color: var(--ink); text-align: right; }
+.why-val .accent { color: var(--good); font-weight: 500; }
+
+.draft-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 10px;
+}
+.draft-body {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink);
+  white-space: pre-line;
+}
+
+.action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+.btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.btn.solid {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.divider-rule {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 28px 0;
+}
+
+.notes {
+  background: var(--paper-deep);
+  border-left: 3px solid var(--accent-expand);
+  padding: 14px 18px;
+  margin-top: 24px;
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  font-family: 'Fraunces', serif;
+}
+.notes strong {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+  display: flex;
+  justify-content: space-between;
+}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div>
+    <div class="brand">7shifts · NYC GTM · Summit Engine</div>
+    <h1>NYC Hospitality Summit <em>Invite Shortlist</em></h1>
+  </div>
+  <div class="meta">
+    30 / 30 selected<br>
+    Ready for Salesforce export
+  </div>
+</div>
+
+<div class="metrics">
+  <div class="metric">
+    <div class="metric-label">Total invited</div>
+    <div class="metric-value">30</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Acquire (net-new)</div>
+    <div class="metric-value">12</div>
+    <div class="metric-target">↑ on target (12)</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Expand (existing)</div>
+    <div class="metric-value">12</div>
+    <div class="metric-target">↑ on target (12)</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Advocate (credibility)</div>
+    <div class="metric-value">6</div>
+    <div class="metric-target">↑ on target (6)</div>
+  </div>
+</div>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>Filters</h2>
+
+    <div class="filter-group">
+      <div class="filter-label">Segment</div>
+      <div class="chip-row">
+        <span class="chip on">Acquire</span>
+        <span class="chip on">Expand</span>
+        <span class="chip on">Advocate</span>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-label">Cuisine</div>
+      <div class="chip-row">
+        <span class="chip">Coffee</span>
+        <span class="chip">Italian</span>
+        <span class="chip">American</span>
+        <span class="chip">+ 14</span>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-label">POS system</div>
+      <div class="chip-row">
+        <span class="chip">Toast</span>
+        <span class="chip">Square</span>
+        <span class="chip">Clover</span>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-label">Min NYC locations</div>
+      <div class="slider-track"><div class="slider-fill"></div><div class="slider-thumb"></div></div>
+      <div class="slider-meta"><span>2</span><span>100</span></div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-label">Min rating</div>
+      <div class="slider-track"><div class="slider-fill"></div><div class="slider-thumb"></div></div>
+      <div class="slider-meta"><span>3.5★</span><span>5.0★</span></div>
+    </div>
+
+    <h2 style="margin-top: 32px;">Target Mix</h2>
+    <div class="target-mix">
+      <div class="target-row">Acquire <b>12</b></div>
+      <div class="target-row">Expand <b>12</b></div>
+      <div class="target-row">Advocate <b>6</b></div>
+    </div>
+
+    <div class="action-row" style="margin-top: 20px;">
+      <button class="btn">Reset</button>
+      <button class="btn solid" style="flex:1;">Re-run</button>
+    </div>
+  </aside>
+
+  <main>
+    <div class="tabs">
+      <div class="tab active">Shortlist <span class="tab-count">30</span></div>
+      <div class="tab">Browse pool <span class="tab-count">876</span></div>
+      <div class="tab">Audit log <span class="tab-count">283 rejected</span></div>
+      <div class="tab">Export</div>
+    </div>
+
+    <!-- Card 1: Acquire -->
+    <div class="card">
+      <div class="card-left">
+        <span class="segment-tag tag-acquire">Acquire · Net-new</span>
+        <div class="company-name">787 Coffee</div>
+        <div class="score-line">
+          <span>fit score <span class="num">98.6</span></span>
+          <span><span class="num">23</span> NYC locs</span>
+          <span><span class="num">4.9</span>★ rating</span>
+        </div>
+        <ul class="why-list">
+          <li><span class="why-key">Why on the list</span><span class="why-val">Independent multi-unit ICP</span></li>
+          <li><span class="why-key">POS</span><span class="why-val">Square <span class="accent">→ displacement opp</span></span></li>
+          <li><span class="why-key">Cuisine</span><span class="why-val">Coffee Shop</span></li>
+          <li><span class="why-key">Reviews</span><span class="why-val">61,770 across NYC</span></li>
+          <li><span class="why-key">Areas</span><span class="why-val">Manhattan, Brooklyn, Bronx</span></li>
+        </ul>
+        <div class="action-row">
+          <button class="btn">Override segment</button>
+          <button class="btn">Remove</button>
+          <button class="btn">Edit draft</button>
+        </div>
+      </div>
+      <div class="card-right">
+        <div class="draft-label">Invitation draft · for Ops Director</div>
+        <div class="draft-body">Hi [Ops Director],
+
+Your 23-location coffee operation with a 4.9-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for 787 Coffee. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team</div>
+      </div>
+    </div>
+
+    <!-- Card 2: Expand -->
+    <div class="card">
+      <div class="card-left">
+        <span class="segment-tag tag-expand">Expand · Existing customer</span>
+        <div class="company-name">DIG</div>
+        <div class="score-line">
+          <span>fit score <span class="num">93.4</span></span>
+          <span><span class="num">28</span> NYC locs</span>
+          <span><span class="num">4.3</span>★ rating</span>
+        </div>
+        <ul class="why-list">
+          <li><span class="why-key">Why on the list</span><span class="why-val"><span class="accent">27-loc growth headroom</span></span></li>
+          <li><span class="why-key">Plan</span><span class="why-val">Comp · 2.2 yrs</span></li>
+          <li><span class="why-key">Deployed</span><span class="why-val">1 of 28 NYC locations</span></li>
+          <li><span class="why-key">Cuisine</span><span class="why-val">American Restaurant</span></li>
+          <li><span class="why-key">Areas</span><span class="why-val">Manhattan, Brooklyn</span></li>
+        </ul>
+        <div class="action-row">
+          <button class="btn">Override segment</button>
+          <button class="btn">Remove</button>
+          <button class="btn">Edit draft</button>
+        </div>
+      </div>
+      <div class="card-right">
+        <div class="draft-label">Invitation draft · for Ops Director</div>
+        <div class="draft-body">Hi [Ops Director],
+
+It's been a strong 2+ years partnering with DIG. Given your 28-location american operation, this one is squarely for you. With 1 of your 28 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team</div>
+      </div>
+    </div>
+
+    <!-- Card 3: Advocate -->
+    <div class="card">
+      <div class="card-left">
+        <span class="segment-tag tag-advocate">Advocate · Credibility</span>
+        <div class="company-name">Union Square Hospitality Group</div>
+        <div class="score-line">
+          <span>fit score <span class="num">89.8</span></span>
+          <span><span class="num">12</span> NYC locs</span>
+          <span><span class="num">4.5</span>★ rating</span>
+        </div>
+        <ul class="why-list">
+          <li><span class="why-key">Why on the list</span><span class="why-val"><span class="accent">Reference flagship</span></span></li>
+          <li><span class="why-key">Plan</span><span class="why-val">Premium · 6.5 yrs</span></li>
+          <li><span class="why-key">Deployed</span><span class="why-val">12 of 12 NYC locations</span></li>
+          <li><span class="why-key">Cuisine</span><span class="why-val">New American Restaurant</span></li>
+          <li><span class="why-key">POS</span><span class="why-val">Toast</span></li>
+        </ul>
+        <div class="action-row">
+          <button class="btn">Override segment</button>
+          <button class="btn">Remove</button>
+          <button class="btn">Edit draft</button>
+        </div>
+      </div>
+      <div class="card-right">
+        <div class="draft-label">Invitation draft · for Ops Director</div>
+        <div class="draft-body">Hi [Ops Director],
+
+What Union Square Hospitality Group has built across its 12-location new american operation, with a 4.5-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 6+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team</div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <strong>Mockup notes</strong> — This is the static view of the interactive Streamlit app. Each card represents one of the 30 selected companies. The "Why on the list" column is built directly from the data signals that earned the company a place. Marcus and Alex can override segment, remove a company, or hand-edit a draft. The Browse pool tab exposes all 876 eligible companies for manual swap-ins. The Audit log shows the 283 rejected companies and which filter dropped each one (franchise list, &lt;50% restaurant, &gt;100 locations, etc.) so any disagreement is fully inspectable.
+    </div>
+
+  </main>
+</div>
+
+<footer>
+  <span>7shifts · GTM Engineering</span>
+  <span>Mockup v1</span>
+</footer>
+
+</body>
+</html>

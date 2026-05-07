@@ -1,0 +1,284 @@
+account_id,company_name,num_locations,pct_restaurant,avg_rating,rejection_reasons
+000e6b6d-fbb6-42a0-a70d-30bcad49ba40,Walgreens Specialty Pharmacy,22781,0.0,3.0784090909090907,"too_large,not_restaurant,low_rating"
+0001e488-ec67-4628-b6fe-5d9aa5305451,Dollar General,21142,0.0,5.0,"too_large,not_restaurant"
+0001c47c-628d-40db-866d-59687e637c7d,Subway,20564,0.9943977591036415,3.4640378548895896,"too_large,known_franchise,low_rating"
+00020c6b-1c15-4481-aad7-a2a84cc3ae9d,Shell,17055,0.0,3.6,"too_large,not_restaurant"
+0000fc17-e21f-4ac6-b42c-d86a7d8f1d1d,Starbucks,16656,1.0,3.72279792746114,"too_large,known_franchise"
+0006e7ec-0fdf-4962-9599-5514ed5d54d7,CVS,16329,0.0,3.05968992248062,"too_large,not_restaurant,low_rating"
+bb6916ee-c57f-479c-bfaf-7a9e1d9b38bb,McDonald's,13865,1.0,3.5179347826086955,"too_large,known_franchise"
+af9d11ea-1049-48cf-a928-d0f9d50a6c4d,Home Services at The Home Depot,11981,0.012195121951219513,3.9865384615384616,"too_large,not_restaurant"
+0005367f-767b-456d-b845-98be0706fe2f,Dunkin',10110,1.0,3.6219895287958117,"too_large,known_franchise"
+0001d786-a05e-42f3-bd88-1dea1a18b911,bp,8753,0.6,3.625,too_large
+0006bd0a-9ebd-4bc0-9e86-51d5d9a41236,Taco Bell,8284,1.0,3.6936708860759495,"too_large,known_franchise"
+0005887e-e69c-4af6-8719-6f8c7a8ca9c0,Domino's Pizza,7285,1.0,2.8725,"too_large,known_franchise,low_rating"
+0006c1f5-40d1-466a-ae4e-8b5dc680b6a3,Burger King,6639,1.0,3.5749999999999997,"too_large,known_franchise"
+000c30b7-c816-4180-891f-6e99ee527675,Pizza Hut,6574,1.0,3.4016666666666664,"too_large,known_franchise,low_rating"
+0000d4b2-b7fe-4584-aad4-9594400e613c,Wendy's,6048,0.9830508474576272,3.5945454545454543,"too_large,known_franchise"
+0012bac4-19ef-494b-a4ef-269c8c5029bd,Sunoco Gas Station,5977,0.0,3.6666666666666665,"too_large,not_restaurant"
+0001a830-5b34-46ac-acef-147f8e0d8205,Target,5602,0.0,3.65,"too_large,not_restaurant"
+0011365b-e693-4bc5-a99a-6cc39e4c10bb,Costco Bakery,4284,0.2631578947368421,4.116666666666666,"too_large,not_restaurant"
+00075404-fe5f-4bad-9d8c-7d976d532b50,Chipotle Mexican Grill,4068,1.0,3.4106557377049183,"too_large,known_franchise,low_rating"
+0005f1e0-9a3a-4aac-82a5-e11aea25ec4c,KFC,3786,1.0,3.302222222222222,"too_large,known_franchise,low_rating"
+033c3838-189e-4c7e-adb6-4b9a0f5b730a,Krispy Krunchy Chicken,3684,1.0,3.9428571428571426,"too_large,known_franchise"
+fa3ee45c-8abb-4d1a-b566-9df8db93a20f,ZENSHI Handcrafted Sushi,3522,1.0,,too_large
+0002f450-9ec0-4e1e-ae82-301d87a0d591,Sonic Drive-In,3466,1.0,3.957142857142857,"too_large,known_franchise"
+00150a60-276c-487b-b4c3-701c72aa6f97,Chick-fil-A,3394,1.0,4.168,"too_large,known_franchise"
+0006eeaa-ef7c-4a8d-8b5f-b1cf8b0e5a41,Jersey Mike's Subs,3308,1.0,3.5588235294117645,"too_large,known_franchise"
+005026be-595a-4a45-8914-65cf4cac17c4,Papa Johns Pizza,3298,1.0,3.172916666666667,"too_large,known_franchise,low_rating"
+00321ad1-f4f5-4a58-b660-640c645fee4d,Popeyes Louisiana Kitchen,3245,1.0,3.7323529411764707,"too_large,known_franchise"
+c9b83038-8b9b-4692-84ef-fa6ab8adbaac,CITGO,2928,0.0,4.7,"too_large,not_restaurant"
+0004f46a-5b5d-453a-ba63-e135386efc4b,Jimmy John's,2776,1.0,3.7666666666666666,"too_large,known_franchise"
+000f5a31-b045-44b6-8119-00feff2bbdd3,Thighstop,2678,1.0,3.352830188679245,"too_large,known_franchise,low_rating"
+00043830-6bda-48ac-9a54-b7b571d7fbab,Panda Express,2640,1.0,3.8055555555555554,"too_large,known_franchise"
+773d8e4f-b0e8-4fb9-ad46-9a85ce80d287,Labcorp,2340,0.0,2.84,"too_large,not_restaurant,low_rating"
+bbcccab0-1187-494b-abac-00bb3f51a4fa,DaVita Nashua Dialysis,2317,0.0,3.712121212121212,"too_large,not_restaurant"
+00066deb-c58b-4423-bd6e-5f4e64ad7968,Panera Bread,2288,1.0,3.537037037037037,"too_large,known_franchise"
+0014e68f-e5b0-4981-ba12-79feffe3237b,Baskin-Robbins,2197,1.0,3.3815028901734103,"too_large,known_franchise,low_rating"
+0016fd39-03e4-48b6-aa7b-e30a5c820c18,Five Below,1946,0.0,4.240625,"too_large,not_restaurant"
+5290d72e-ed7a-41aa-917f-43cc0248e017,GNC,1917,0.07017543859649122,3.981132075471698,"too_large,not_restaurant"
+cdbad4f3-c737-4adc-ba52-5cbdb6018ee0,Best Buy Express Kiosk,1910,0.0,3.7142857142857144,"too_large,not_restaurant"
+00afa020-4a7d-437a-8609-ca389c395056,Whole Foods Market,1875,0.7115384615384616,3.870967741935484,too_large
+002046d2-907d-4667-9e9d-7807573ddf8a,Tropical Smoothie Cafe,1724,1.0,4.183333333333334,"too_large,known_franchise"
+000d203c-fc3a-4e59-a11a-c1165469514c,IHOP,1704,1.0,3.9565217391304346,"too_large,known_franchise"
+cf9062b5-4b2c-40db-be4c-bfa17ad517bc,Farmer's Fridge,1622,1.0,3.8160000000000003,too_large
+0025bb46-7588-4216-8706-57b1720951bb,Five Guys,1540,1.0,4.112903225806452,"too_large,known_franchise"
+cfec70e6-e47b-4f2c-b9d4-b8d3d1fd4747,PetSmart,1537,0.0,4.24,"too_large,not_restaurant"
+001951c3-8e55-4d03-b0cc-4ce5aa82d06d,Applebee's Grill + Bar,1507,1.0,3.783333333333333,"too_large,known_franchise"
+00030eae-c361-4fd7-82f3-9ba5411ac99e,Buffalo Wild Wings,1406,1.0,3.715,"too_large,known_franchise"
+81748199-a15f-45e5-95c2-9a2dac442e59,Spectrum,1405,0.0,3.233333333333333,"too_large,not_restaurant,low_rating"
+1e94bf70-127f-4f34-a918-b8d786d42921,Weight Watchers,1373,0.0,4.519047619047619,"too_large,not_restaurant"
+62ec39b3-a639-47a9-a13a-eaac83cda84f,Marshalls,1279,0.0,4.154166666666667,"too_large,not_restaurant"
+00506412-79e2-41b7-b5e2-eaf91d5aaa25,Denny's,1277,1.0,3.7,"too_large,known_franchise"
+001e0ae8-b8d4-407d-b04b-f7a52c86a062,Smoothie King,1272,1.0,4.1,too_large
+9948d307-661c-4fbc-8056-fed61fa00035,Michael's,1271,0.08333333333333333,4.35,"too_large,not_restaurant"
+3bc90ed1-7829-4abc-9c45-ed7b299d92bf,Carter's,1226,0.0,4.3125,"too_large,not_restaurant"
+002bbf8b-a3d3-4a40-9338-e7d2799009e2,Chili's Grill & Bar,1218,1.0,3.8333333333333335,too_large
+0059a3dc-e947-4080-ae03-399cc9f5c4b9,KWIK TRIP #870 ALT FUELS,1207,0.0,3.0,"too_large,not_restaurant,low_rating"
+63097b47-39be-495e-ad21-37d6980f2ce6,Macy's eSpot Kiosk,1184,0.0,4.053571428571429,"too_large,not_restaurant"
+004c9ed1-570b-459f-9c90-54f865ad9b81,It's Just Wings,1172,1.0,2.4000000000000004,"too_large,low_rating"
+00114564-4e83-424c-9b16-da8bd5934a0a,Auntie Anne's,1166,1.0,3.6485714285714286,"too_large,known_franchise"
+0025309c-8aa8-4f92-b804-45191dc576c3,Crumbl,1108,1.0,4.6625,too_large
+6ee27555-6e7e-48fc-a80e-ccd714aa9f13,European Wax Center,1073,0.025,4.805405405405406,"too_large,not_restaurant"
+000b604d-9ce4-4f9f-8916-180e0255ad9e,Cold stone creamery,1070,1.0,3.993333333333333,too_large
+00f71db2-67d0-4548-9799-702fa98cfa2f,Cinnabon,987,1.0,3.725,"too_large,known_franchise"
+ea385844-b1aa-441e-bb2f-4e1b57ab8c93,Elizabeth Padgett-Mary Kay,980,0.0,4.966666666666667,"too_large,not_restaurant"
+0018ecbe-17ee-4310-9e90-3a401147bdf0,Raising Cane's Chicken Fingers,965,1.0,4.2272727272727275,too_large
+de99d6d3-161b-4d62-a247-7dccc23cc066,Claire's,951,0.0,3.98125,"too_large,not_restaurant"
+9bd597ab-1c44-4344-be01-8af2684347cc,Olive Garden Italian Restaurant,950,1.0,3.9666666666666663,too_large
+54f1d7ce-a5c8-4a9a-a942-0f0aa9d07936,The Bistro - Eat. Drink. Connect.®,942,0.7894736842105263,3.9444444444444446,too_large
+00c375fb-5b2a-41bf-b286-7b2b5a05ec16,Bojangles,885,1.0,3.7,too_large
+42789fbe-d816-4fe3-a22b-f78f9cc8f692,BJ's Wholesale Club,879,0.3333333333333333,4.34,"too_large,not_restaurant"
+001455f4-aac1-4237-af69-d39d5717fa24,Charleys,867,1.0,3.9555555555555557,too_large
+00325895-9fd7-4813-b0ea-174c40130b6c,QDOBA Mexican Eats,845,1.0,3.78,"too_large,known_franchise"
+0edc64fc-8080-42d1-8120-8a1eadac9241,Famous,813,0.07142857142857142,3.9923076923076923,"too_large,not_restaurant"
+ea9526b4-824e-4660-b568-070f3f9e746a,Dick's,805,0.0,3.5,"too_large,not_restaurant"
+4884a0ac-73e7-4187-8866-4333c64af8f8,China Wok,788,1.0,3.809090909090909,too_large
+76bfba75-cbbe-4fa9-87a1-9cc1fc251d2d,Victoria's Secret & PINK by Victoria's Secret,788,0.045454545454545456,4.1761904761904765,"too_large,not_restaurant"
+63cdd5bd-f333-4e1c-a96d-b89d44d94cb6,Ashley Outlet,786,0.0,1.0,"too_large,not_restaurant,low_rating"
+00386099-f1d9-4725-bdae-7630700b7ddb,Barnes & Noble,772,0.047619047619047616,4.229411764705882,"too_large,not_restaurant"
+00cef2b4-4457-4f61-bc26-a07a47c79c3c,Checkers,740,1.0,3.687878787878788,"too_large,known_franchise"
+0001cb1c-f9db-4581-be0d-23b793d4331b,Jamba Juice,710,1.0,3.6666666666666665,too_large
+0050872e-c86e-40fa-991e-79a109a86c4c,Tim Hortons,699,1.0,4.064285714285714,"too_large,known_franchise"
+ac380649-caea-4f0b-9bde-a7bbdf9f30c8,The Burger Den,690,1.0,3.4499999999999997,"too_large,low_rating"
+014988f7-e4e7-4d1e-a0bd-5dae26bf9318,Outback Steakhouse,678,1.0,4.4,too_large
+e7d4620b-a0e1-4379-94c6-d964782a5a76,Pandora,673,0.0,3.8863636363636362,"too_large,not_restaurant"
+000bc9d7-edda-4901-81b0-fefba12a237e,Edible Arrangements,628,0.0,3.3774193548387097,"too_large,not_restaurant,low_rating"
+e01d0317-955d-4b5e-955e-d0940cca6fbe,Spencer's,628,0.0,4.699999999999999,"too_large,not_restaurant"
+b5ad7f7c-6f34-40fd-97d9-a4bf400cf07a,LA Fitness,595,0.0,4.183333333333333,"too_large,not_restaurant"
+0025f920-f483-48c7-bc4b-05029476d92f,Rita's Italian Ice & Frozen Custard,584,1.0,4.316666666666666,too_large
+00052405-0b1b-4c2f-9d34-23d7206e3864,Danielle Skintegrity LLC,574,0.0,4.508333333333334,"too_large,not_restaurant"
+004818f1-9d0c-4398-99c8-1e53da3c9588,Pardon My Cheesesteak,573,1.0,2.5153846153846158,"too_large,low_rating"
+c5579d36-3f0b-4b18-bcd5-3f802ab6aaaf,Crunch Fitness - East Meadow,525,0.037037037037037035,3.8884615384615384,"too_large,not_restaurant"
+000acf18-df80-4e11-822f-327f6256fbe5,Red Lobster,521,1.0,4.075,too_large
+84d042f8-ae86-43f7-a7bf-15d1d616f34f,DSW Designer Shoe Warehouse - Newly Remodeled,498,0.0,4.1625,"too_large,not_restaurant"
+e0b5ee08-8e63-460f-baf8-b0c9e343f6f5,Jet's Pizza,480,1.0,3.575,too_large
+ebbb92e3-95fb-406e-a311-c99d0ac05afb,CAVA,475,1.0,4.546666666666667,too_large
+007e8e66-2fe9-4877-9e64-6ff5a88ea7d9,Potbelly,474,1.0,4.057894736842105,too_large
+525c6273-e3ab-4db5-8b7c-2931458bcd36,Chuck E. Cheese,473,1.0,4.05,too_large
+3f0ba3e2-4afc-40f0-bd14-12e6906a953d,CPR Cell Phone Repair Barboursville by Assurant,458,0.0,4.977777777777778,"too_large,not_restaurant"
+beb0ba37-0e7b-41cb-bf23-2b9567df4715,Banter by Piercing Pagoda,444,0.0,4.9,"too_large,not_restaurant"
+308a4dd5-e569-409e-92ab-7f3b1aa00809,Herbal Life,443,0.42857142857142855,4.533333333333333,"too_large,not_restaurant"
+003f58fd-2018-4fab-ac1d-173a55113c65,Household Appliance Parts,423,0.1111111111111111,4.3500000000000005,"too_large,not_restaurant"
+2b7910af-5b85-4c37-8a03-2a0d8de8ac59,Starbucks,423,1.0,3.6571428571428575,"too_large,known_franchise"
+00b55879-8cb6-4b93-babb-46dcbc73b2ea,Shake Shack Victoria Gardens,423,1.0,4.110526315789474,too_large
+00634fd1-ea1d-491d-bfd8-b903b58b8af4,Panoramic view,418,0.6153846153846154,4.628571428571428,too_large
+98050721-e0f7-4442-bd7a-21d800bd50ad,MrBeast Burger,416,1.0,3.25,"too_large,low_rating"
+3985346e-4f59-4161-a919-c155ca91b882,Vans,413,0.0,4.477777777777778,"too_large,not_restaurant"
+265da33b-a1be-44b1-bab4-c469b2ba0062,Wetzel's Pretzels,406,1.0,3.7125,too_large
+8d3216c3-c413-4334-a1b0-b1c3c802fa16,Playa Bowls,397,1.0,4.575862068965517,too_large
+007406df-a513-42d1-be6b-87993b917afe,Sbarro,397,1.0,3.7,too_large
+003d7b62-e974-4cea-905b-5b3f08167357,Party City,395,0.038461538461538464,3.878947368421053,"too_large,not_restaurant"
+3b756192-6670-42cd-b6ac-91f84bdcdafc,TenderFix by Noah Schnapp,390,1.0,1.4,"too_large,low_rating"
+0040d4b0-2fe5-4e4d-9a6e-06568275aa4b,Champs Chicken,390,1.0,3.7,too_large
+cd536792-52b3-4be2-bb88-5656f07a42ed,Hickory Farms at Kirkwood Mall,379,0.0,3.3,"too_large,not_restaurant,low_rating"
+0e49e036-60e0-4c82-941e-bf063a940c8f,Dave's Hot Chicken,370,1.0,4.542857142857143,too_large
+37327cae-5468-4fc6-8307-f0faaa4733cb,Insomnia Cookies,364,1.0,4.247619047619048,too_large
+002191da-6b3e-44fa-9259-97ad42030f35,Krispy Kreme,362,1.0,4.171428571428572,"too_large,known_franchise"
+2243ab73-311a-47a6-bde1-738fc6ce0ce9,Life Time,356,0.06666666666666667,3.9285714285714284,"too_large,not_restaurant"
+68368580-369d-4a52-b108-c05d934cce68,Nordstrom Ebar Artisan Coffee,356,0.8125,4.4,too_large
+d430aeb8-9143-4547-8078-29f119a9ef9f,Carvel Express,349,1.0,4.08840579710145,too_large
+001302fb-8096-42b4-b090-d95ca5ca4823,Golden Corral Buffet & Grill,344,1.0,4.7,too_large
+f2349513-9334-494c-944f-1415ab002144,White Castle,342,1.0,3.891666666666667,"too_large,known_franchise"
+16996f84-d337-42c3-b972-aeae290ea707,MLB Ballpark Bites,334,1.0,,too_large
+1ef9d912-9809-429c-9475-10fbc418add5,Champs Sports,333,0.0,4.0125,"too_large,not_restaurant"
+c772a53f-7766-4931-a7f8-efd859656ab0,Kung Fu Tea,327,1.0,4.183333333333334,too_large
+458a9066-8534-4830-8bf3-ef529aef9463,Build-A-Bear Workshop,326,0.0,4.625,"too_large,not_restaurant"
+002a7969-5e1c-4221-bd74-3fc44f10d3df,Penn Station East Coast Subs,325,0.0,3.2,"too_large,not_restaurant,low_rating"
+d012d1eb-a7b0-482f-81b8-79b4e65e92a5,Hilton,307,1.0,3.466666666666667,"too_large,low_rating"
+0072630d-25d5-40e3-a5eb-b7dfa81b1b89,See's Candies,299,1.0,3.15,"too_large,low_rating"
+50499fba-80f2-4466-9f0c-2085c3995861,Ralphs Fresh Fare,289,0.0,5.0,"too_large,not_restaurant"
+006e521a-28ed-481d-9432-4225ae2373ed,sweetgreen,287,1.0,3.6209302325581394,too_large
+e0b217f0-c02f-4d61-a694-56118546f888,Paris Baguette,286,1.0,4.331428571428571,too_large
+94f9e1ac-f698-4229-ab29-8439bb8f0270,Holistic Haven,276,0.0,4.966666666666667,"too_large,not_restaurant"
+4d6cac76-437f-49aa-8005-f0a7dc0f182f,Express Shop,262,0.0,5.0,"too_large,not_restaurant"
+5bda4711-5656-4b08-9b1b-967dc2d5d3b5,Lin's Mongolian Grill,256,1.0,3.85,too_large
+cd9f4d3b-e045-4ffa-8c39-531cf9cf48a9,Peet's Coffee,256,1.0,3.225,"too_large,low_rating"
+01fd4b70-44e7-4585-8bc0-00e3091b1eb8,Karentoloza_Stilos,255,0.0,4.8500000000000005,"too_large,not_restaurant"
+80c24bf0-72c5-431a-a200-7981b93bc58c,Perkins American Food Co.,246,1.0,3.9,too_large
+3d2b5ca1-3b67-4626-af4c-1af5c70af56e,Finish Line,245,0.0,3.966666666666667,"too_large,not_restaurant"
+578ee7ea-0f52-4c6d-955c-00c1cde6d0d1,AAA OKC - Quail Springs Tire & Auto Insurance Travel Center,244,0.0,2.7,"too_large,not_restaurant,low_rating"
+ffe2c0db-6e4f-46f5-9d10-bab8f778d476,L&L Hawaiian Barbecue,235,1.0,4.25,too_large
+1e366c4f-bbbc-43a9-85b8-30bbddf115a0,bb.q Chicken Boylston,234,1.0,4.271428571428571,too_large
+839c6746-3536-425a-bbea-f0f01a702746,China House,232,1.0,3.75,too_large
+18f6e9c2-d9a7-4961-b512-08d141ab1e3c,SOG Cafe,219,1.0,4.315853658536585,too_large
+e9c96a87-411c-4e99-b202-0f10829161e1,P.F. Chang's,215,1.0,4.183333333333334,too_large
+03d33ce6-93b1-4ae3-8c28-5ad4e5508d8f,Sunrise of Lincoln Park,209,0.0,4.333333333333333,"too_large,not_restaurant"
+0322bbfc-3e71-4ec7-ad41-55e9b9a33010,Teriyaki Madness,209,1.0,3.3,"too_large,low_rating"
+132da567-f74d-4992-a325-664df6e7e1c0,Yankee Candle,209,0.0,4.1,"too_large,not_restaurant"
+4b1179c6-fa2b-473a-aefd-2c334a33ffe2,Man Vs Fries,203,1.0,,too_large
+30993a5e-b124-45df-b245-7c83c3bf871b,Ben & Jerry's,201,1.0,3.788888888888889,too_large
+71ba4b6e-2025-42e6-885a-15fdb6c210d6,Tous Les Jours Cafe,200,1.0,4.108333333333333,too_large
+3dbce0e8-6084-46e5-81d8-dae442a9257f,Tumi,196,0.0,4.264285714285714,"too_large,not_restaurant"
+075ce3c6-9cef-4dfb-a4d2-79877d263750,El habanero street tacos #4,193,1.0,4.333333333333333,too_large
+b7ffc10f-749b-4be8-9f8b-43944c7ac6a5,China Garden,189,1.0,3.88,too_large
+654eb3e4-ccd4-4098-8944-36774833cd3a,Gong Cha,189,1.0,4.152941176470588,too_large
+1c97028e-53b7-4f5e-a9d5-56419d7e6d25,Restaurant Depot,184,0.8,4.0200000000000005,too_large
+5776bbaf-125a-4452-ab38-804a8a7c431b,Amway Product Distributor,181,0.2,4.1125,"too_large,not_restaurant"
+01f05336-b711-42f3-9bc5-993c330ffb94,Salon Coiffure,181,0.0,4.514285714285714,"too_large,not_restaurant"
+7e6b7d8e-1dd2-4411-928c-1bb0dde5a1e2,Dave & Buster's Anchorage,181,1.0,4.15,too_large
+02263733-ccc2-4bf4-9889-841f0f58055f,JP Mechanics,176,0.0,5.0,"too_large,not_restaurant"
+0073e07e-a54e-4278-9faa-6d8c0314038d,Smashburger,174,1.0,4.2,too_large
+97261522-61e1-461b-a1c1-413b1a794be1,"Tommy Bahama Restaurant, Bar & Store",170,1.0,4.5,too_large
+d2311281-997c-409f-9bd3-cb6b2b76acf2,Great Wall,170,1.0,3.894117647058824,too_large
+a11b15ac-f888-4bb4-a361-bc9b52e21681,Sarku Japan,170,1.0,4.1625,too_large
+73007527-0975-4ca1-95c8-2cd265152768,Philly Pretzel Factory,168,1.0,4.316666666666666,too_large
+4f2346c0-faa0-4a62-aec7-b8d6be42d710,Ledo Pizza,167,1.0,4.7,too_large
+2df2d3fc-0a63-44f9-9be0-73895a9114ff,COACH Outlet,166,0.0,5.0,"too_large,not_restaurant"
+03ca21a3-5df2-4b83-af6a-f00b8f97919f,New China,161,1.0,3.6999999999999997,too_large
+0f34571b-c696-4b99-8af7-5b82559d645b,Armani/Ristorante,161,0.1,4.311111111111111,"too_large,not_restaurant"
+61e32241-7cd6-47cc-9413-11a6ea4364b7,IKEA Pick-up location,158,1.0,4.0,too_large
+a5f18fde-a4e5-4e60-aa1b-785af24495bf,KPOT Korean BBQ & Hot Pot,156,1.0,4.6571428571428575,too_large
+b7b6ddc8-a8b1-45c1-80b3-f07e39486fc9,TCBY,156,1.0,3.7399999999999998,too_large
+dab26d80-f41a-4743-b2d0-f215bce4d89b,Pollo Campero,155,1.0,4.5,too_large
+99f4d8b9-c08d-4181-9126-bd07d7b07a09,Bonchon,154,1.0,4.381818181818182,too_large
+7512ce09-e51f-426a-91b1-6616aa83b107,Restoration Hardware,147,0.3333333333333333,4.4,"too_large,not_restaurant"
+a1a35a41-8d7f-4c7e-850b-74457da71495,BROOKS BROTHERS,144,0.5,4.2,too_large
+b3ff2c3a-a3b9-45ec-ba7e-fb8e39d552ad,Duck Donuts,143,1.0,4.5,too_large
+3d638d4a-6039-44d9-ad85-7baae4e581a0,Ming's Bubble Tea,135,1.0,4.5,too_large
+dec340c3-e188-4f87-b354-d97a230e8558,Johnson Controls Inc,133,0.0,,"too_large,not_restaurant"
+3a817388-ca70-4a3e-96ed-9e3afd47dfc2,China One,132,1.0,3.9,too_large
+dbf98a26-abcb-487f-937b-a57bc6bb6aaa,Hangry Joe's Hot Chicken & Wings,130,1.0,4.7,too_large
+7ea24f7f-aa5b-444b-a865-b9462d7b37bd,Hyatt,129,0.6666666666666666,4.5,too_large
+bae15e1c-7ec8-4be0-97b9-111c83bd621f,Wonder,127,1.0,3.779310344827586,too_large
+b763fa81-58b5-4737-8eed-ff3bb17ba15f,Shah's Halal Food,125,1.0,4.6,too_large
+feeb2273-de73-4ea3-839a-b340c1cae2a6,Crumbs & Co. Bakery,123,1.0,5.0,too_large
+ac4ad89a-807d-4f8c-8bd4-bac0980a895c,Smith Fitness Center,121,0.0,4.6,"too_large,not_restaurant"
+4364b65e-359d-4312-b811-621baac2a793,Pizza Factory,120,1.0,3.9,too_large
+43c96b22-f1f6-4c4c-aaf2-df2f82d87410,Just Salad,120,1.0,4.282608695652174,too_large
+765e4178-0500-41a1-93c6-585da2affe2f,Miller's Ale House,119,1.0,4.2,too_large
+1080a89b-e992-477c-8194-b674df65276f,OMNILIFE,116,0.0,4.488888888888889,"too_large,not_restaurant"
+e3e47324-3847-48a7-884c-48830748a10b,Bento Sushi,111,1.0,4.08,too_large
+66d8b82b-cca1-44b1-ad0b-13ad62180099,Amboy Vintage Wine & Liquor slickdeals,110,0.0,4.333333333333333,"too_large,not_restaurant"
+e3d8d398-4adf-49ff-884f-b31ee3627bed,Van Leeuwen Ice Cream,107,1.0,4.441666666666666,too_large
+9b483c94-1c4f-49c5-9b3b-0512a66b029b,Raise The Roost,107,1.0,2.4,"too_large,low_rating"
+ab034f31-3b89-4071-bd0d-a070fbdb0e04,Golden Krust Caribbean Restaurant,103,1.0,3.622727272727273,too_large
+00327995-1f35-486b-b3cd-30ae0effdaaf,Blimpie,103,1.0,3.9181818181818184,too_large
+295477a0-8a82-4c73-8d79-cb7cce359828,Chopt Creative Salad Co.,102,1.0,4.632142857142857,too_large
+48cb97eb-4c61-4c35-a5d0-fd3e93fd63e6,Tiffany & Co.,98,0.0,4.328571428571428,not_restaurant
+581d11d1-5581-452b-a386-18ef1864ca65,Happy Lemon,94,1.0,3.4,low_rating
+32ea9c95-e8f5-4caf-883f-927d7cf4af52,Superior Grocers,88,0.0,4.0,not_restaurant
+bad2ce9c-85bd-4ca0-ac94-f3ef6a2f6d5b,ALL NATURAL HEALTH & WELLNESS NUTRIENTS,79,0.4,,not_restaurant
+2f585ab1-4e8f-49a0-bbc0-73eaea8ba500,Marc Jacobs - St. Louis Premium Outlets,77,0.14285714285714285,4.1,not_restaurant
+03c00070-54cc-4aad-b9f0-f90f23c9a430,AC HAIR STUDIO &SKIN CARE,73,0.0,5.0,not_restaurant
+11283a33-03af-41e5-9829-dcf8216eaf62,DIOR CAFÈ,72,0.0,4.2,not_restaurant
+0872d757-57bb-4afb-b1ca-4d2bf5a130e6,Aritzia,68,0.0,3.88,not_restaurant
+7c1a7f41-73a2-4ac2-97ac-94418e796279,99 Ranch Market,67,1.0,3.4,low_rating
+0603c754-2ed8-4f9c-b583-9918da008e45,Nrgize,66,1.0,3.1,low_rating
+be61d912-be38-4111-8a21-bfa8fbfc84fa,Foodtown,65,0.0,3.9,not_restaurant
+5c685930-27aa-483c-bcc4-b1c071d10706,Amazon Fresh,65,0.0,4.3,not_restaurant
+f0987b04-ddb7-45d9-957f-ca17590c9958,Villa Italian Kitchen,62,1.0,3.3000000000000003,low_rating
+9b633a77-875e-40b3-992f-2497d562bf43,Sur La Table,60,0.0,4.066666666666666,not_restaurant
+cb8bd488-501b-4052-b502-31888137ec0f,Pret A Manger,59,1.0,3.9499999999999997,known_franchise
+c61a0755-911f-4fd7-89d7-4fb4a2cd6ed0,Nathan's Famous,56,1.0,3.215,low_rating
+369a2a6e-865a-4a82-bada-2388a95fb55a,Restaurant,55,1.0,3.4333333333333336,low_rating
+19a1f840-b385-4470-b6c2-1c59a339f803,Le Pain Quotidien,49,1.0,3.8999999999999995,known_franchise
+7004c8cc-9507-49b2-b35a-3a0e55a81b35,MANGO,48,0.0,4.5,not_restaurant
+028377ce-b832-40fb-ad9f-266f6721a7e2,LALA Wine & Liquor,43,0.0,4.5125,not_restaurant
+6ab7740b-90c3-4a9a-9eb6-19c503993272,"Sub-Zero, Wolf, and Cove Showroom",43,0.0,4.4,not_restaurant
+9e24e353-11b3-47f4-9c14-913c35c6f3e4,Genji Sushi,41,1.0,3.4,low_rating
+0df71887-9529-4c4d-b5d7-f5cfa1a44bf1,Suitsupply Boston,39,0.0,4.75,not_restaurant
+c0a75c4d-02eb-4d10-a0fc-74ee69d4257a,Valentino,36,0.0,4.05,not_restaurant
+bcb58550-f495-4254-a2ef-74572ef0926f,Red Star Bar,34,1.0,3.2375,low_rating
+cdefa09b-3e27-437a-ab0d-8b827aaf14b3,Fendi New York 57th Street,33,0.0,4.1000000000000005,not_restaurant
+b91399f3-d5ed-4003-89be-3ae7c382cd13,The Market at Westfield,32,0.0,4.7,not_restaurant
+c6a03b30-9ae1-4c86-a438-6dca4cf8b2eb,Buddy V's Cake Slice,30,1.0,1.0,low_rating
+95edfb45-a359-4298-8238-c165467c3334,St. John Knits Boutique,30,0.0,4.45,not_restaurant
+65780b41-c88e-498f-9ff2-267c57225a71,Fly E-Bike Flushing,29,0.0,4.171428571428571,not_restaurant
+6eed512a-65b3-43c2-8806-0579606906f1,Juice Press,26,1.0,3.456896551724138,low_rating
+1947412e-b012-418b-b1f0-1ee93014740e,"MAROON CELLARS WINE LIQUOR & SMOKE SHOP - CBD, KRATOM, VAPE, HOOKAH,THC-A, DELTA 8, JUICY BARS, DETOX, SHROOM,",25,0.0,4.0,not_restaurant
+eee0baf9-407d-4699-8744-403164effeac,Freshii,22,1.0,3.0,low_rating
+fb4b792e-1eb0-4fa3-9cce-3f7860c3cc03,H&H Bagels,19,1.0,3.3333333333333335,low_rating
+5e481931-bf17-4d2c-aa95-05da8ff94377,Herbalife club,19,0.0,4.0,not_restaurant
+b7853947-b686-48ec-835d-46ad726adfd1,Christian Science Reading Room,18,0.0,5.0,not_restaurant
+5ceb79e9-0683-4244-81ee-5d0fe39eec43,Enterprise,18,0.0,,not_restaurant
+0c615224-7f21-4caf-8f37-35e503fa43c3,CIBO Express Gourmet Markets,18,1.0,2.1,low_rating
+9cd988af-138f-4c4d-bdfc-23b59473dcb2,The RealReal CaféCafé,17,0.2,3.9799999999999995,not_restaurant
+0f7f146e-05bb-4845-a4ab-247a96048130,Bici Coffee,17,1.0,3.466666666666667,low_rating
+2462ffac-fa84-4e95-b037-f9dfc0d8a78e,Housing Works - Downtown Brooklyn Community Health Center,16,0.038461538461538464,3.9458333333333333,not_restaurant
+3fdae0a6-8664-4d7e-ab17-7aec9d880289,Anheuser-Busch,15,1.0,3.2,low_rating
+4b68a0bf-8411-465b-81e9-729d26a60780,Greencare Recreational Marijuana Dispensary & Weed Delivery,15,0.16666666666666666,2.46,"not_restaurant,low_rating"
+5c394970-cc20-45fc-ae53-74387abf3356,Manchu Wok,12,1.0,1.7000000000000002,low_rating
+ef6498e7-c883-47f9-bee9-2e1c29a8839c,Grilled Cheese Society,12,1.0,1.8,low_rating
+420a1178-47fe-4af3-a06f-33b6bf11c2eb,Nutrition by Tanya- Chicago,12,0.1111111111111111,4.9799999999999995,not_restaurant
+2d996dc5-d004-4b76-b4ef-c3c4dae9d16d,Zaro's Family Bakery,11,1.0,3.3818181818181823,low_rating
+2fc9fea4-1f53-4096-a05d-43f757ec7b5d,Kwality Ice Cream,11,1.0,3.4,low_rating
+4feb6c9d-cbae-4c74-b5e5-f684a6253b1c,CaptiveAire Systems.,10,0.0,5.0,not_restaurant
+a27c1117-4c2f-4084-95a9-5f11e24a952c,Planet Wings,9,1.0,3.35,low_rating
+117f72bd-3e28-4bcb-9c05-357ddbfea88e,American Girl,9,0.0,4.5,not_restaurant
+1b17d534-cb98-4766-b025-1c1f5dbaa53d,La Gran Parada,8,1.0,3.3,low_rating
+7b4d710a-a0d0-4ad1-8f32-ef8ff3b0649a,Hanger,8,0.0,1.0,"not_restaurant,low_rating"
+35c5d908-c672-4cf1-9e90-cd1256ec346d,Panda Kitchen,8,1.0,3.3,low_rating
+c7466b39-0911-4c8a-b572-6386d9525f2f,PlantShed,8,0.375,4.125,not_restaurant
+eaf8edef-c0e2-4a40-b4fe-b858ab49f94c,illy,7,1.0,2.55,low_rating
+0148e6a3-59a1-470c-80cc-678bceb5bee2,The Water Hazard Bar + Lounge at Chelsea Piers,7,0.2,4.220000000000001,not_restaurant
+788fd726-00f1-4ee2-ae13-98a12e2a3bf9,Magic Authentics Team Store,7,0.0,4.4,not_restaurant
+33b8d865-7642-432d-9836-4b9a5d40588c,Bissinger's,7,0.0,5.0,not_restaurant
+ba7da0dc-539d-429b-85a4-be8b66f2a3d6,New Era Services LLC,7,0.3333333333333333,4.55,not_restaurant
+148d5203-469a-403f-a1fd-93a1ca7e8fd4,Sony Corporation,7,0.0,3.0666666666666664,"not_restaurant,low_rating"
+5d3f9290-0507-4a41-8ed5-6b0edc132271,Fooda,6,1.0,1.3,low_rating
+18723285-41ae-4c84-b2c4-d507e49310b4,Mailto Plus,6,1.0,1.0,low_rating
+1a56d067-44ba-4b89-811f-53092ef8e274,Girl Scout Central Shop,6,0.0,4.3,not_restaurant
+528108bb-ca7c-4457-acda-904332b0c309,EVEN Kitchen & Bar,6,1.0,3.0,low_rating
+07c30c14-7d22-4ddc-9b35-0d3a84448b95,Thai Mis Delicias on 6th ave,6,1.0,3.25,low_rating
+c2de04e6-8d19-4629-a69f-504e7721e8a9,Footprints Cafe,6,1.0,3.442857142857143,low_rating
+b9b3303a-7c16-453c-87e3-34fcf81a9956,Bed-Stuy Fish Fry,6,1.0,3.466666666666667,low_rating
+c6a550ab-9695-4f73-8bbc-d3ea7dab8609,Sukoshi,5,0.0,3.9,not_restaurant
+86940fa0-4a5c-434d-b7d3-682d7c4a06c4,Rapha,5,0.0,4.199999999999999,not_restaurant
+1cbab741-ddf2-4622-9627-ccb92a6b2ae3,J & J Bagel & Deli,4,1.0,3.325,low_rating
+b069e68f-a504-4bfc-847d-ef7e5c6a12da,TACOZONE SUNSET PARK,3,1.0,3.466666666666667,low_rating
+f83b7f8d-8826-4213-a362-a1ef96f85916,NYJapanese Restaurant Association,3,1.0,1.0,low_rating
+07b74815-72f5-4ac1-a9ab-86141130d6b2,Peppa's Jerk Chicken,3,1.0,3.3666666666666667,low_rating
+5f3169fc-56f2-4be8-8dcd-f0436d198635,Mr. Dong,3,1.0,3.0,low_rating
+075cc20c-99e3-4c3e-8b04-5946a024b48e,Sunrise Delight,3,1.0,3.0,low_rating
+e719ef59-fc15-4d64-a3e7-4bc4d65b7201,Parcelle,3,0.6666666666666666,3.3333333333333335,low_rating
+01375a63-2d6d-44ed-a7e7-b89b32d9b142,The International Chicken Co.,2,1.0,2.6500000000000004,low_rating
+7ead0a14-3c01-43fb-ba65-e1c046330589,The Met Store,2,0.0,4.35,not_restaurant
+32f55348-9680-4cd9-b019-99b30de770aa,Frank's Pizzeria (Broad St),2,1.0,3.1,low_rating
+d7aac048-d1b2-4434-a8b3-3eb3b5f9489d,Pita Grill,2,1.0,3.3499999999999996,low_rating
+0946849a-5940-4354-ba89-3f84c3a370c8,Tacos el Pachi 3,2,1.0,3.05,low_rating
+ec9bbdf1-d2fb-4308-8839-0a7dcb517bf8,Via Carota,1,1.0,4.4,too_few_locations
+85b3c7f9-8e84-421a-a3e6-fdc68f2e0b5b,Maison Premiere,1,1.0,4.6,too_few_locations
+65086964-b408-4806-9f07-b8a92a0514d1,Celestine,1,1.0,4.3,too_few_locations
+49c473e3-8706-4b5a-8d4c-f47cf3ce7b17,Balthazar,1,1.0,4.4,too_few_locations
+3409c7f9-b090-4ffa-8a84-c2e561d511dd,Beauty & Essex,1,1.0,4.4,too_few_locations
+ba9a9e79-64fa-4641-a863-76a05548d7ef,Butter,1,1.0,3.95,too_few_locations

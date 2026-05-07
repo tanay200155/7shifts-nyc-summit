@@ -1,0 +1,331 @@
+account_id,company_name,website,num_locations,pos_vendor,city,cuisine_type,nyc_location_count,operational_count,restaurant_count,avg_rating,median_rating,total_reviews,rated_locations,pct_restaurant,pct_operational,primary_cuisine,primary_price_tier,pos_observed,nyc_neighborhoods,pos_final,domain_norm,name_norm,fail_too_large,fail_too_few_locations,fail_known_franchise,fail_not_restaurant,fail_low_rating,is_eligible,name_compact,company_id,crm_domain,plan_name,locations_in_7shifts,customer_since,customer_tenure_yrs,is_customer,customer_headroom,segment,fit_score,invitation_draft
+afdada8d-6327-4164-8de4-d611e29f5b9d,787 Coffee,787coffee.com,33,Square,New York,,23,18,23,4.886956521739131,4.9,61770,23,1.0,0.782608695652174,Coffee Shop,$,Square,"Bronx, Brooklyn, New York",Square,787coffee.com,787 coffee,False,False,False,False,False,True,787coffee,,,,,,,False,23.0,Acquire,98.6,"Hi [Ops Director],
+
+Your 23-location coffee operation with a 4.9-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for 787 Coffee. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+07c3a9fc-bd65-49b3-ab48-c40b8a123c93,7th Street Burger Nomad,7thstreetburger.com,29,Toast,New York,,22,22,22,4.572727272727272,4.5,11640,22,1.0,1.0,Hamburger Restaurant,$,Toast,"Bronx, Brooklyn, Long Island City",Toast,7thstreetburger.com,7th street burger nomad,False,False,False,False,False,True,7thstreetburgernomad,,,,,,,False,22.0,Acquire,94.7,"Hi [Ops Director],
+
+Your 22-location hamburger operation with a 4.6-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Toast are exactly who this room is for.
+
+I'd love to hold a seat for 7th Street Burger Nomad. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+fdf983af-4607-4164-97ce-aaed1e780e84,Baya Bar - Acai & Smoothie Shop,bayabar.com,42,Clover,New York,,26,26,26,4.476923076923077,4.55,3048,26,1.0,1.0,Health Food Restaurant,$,Clover,"Brooklyn, New York, Staten Island",Clover,bayabar.com,baya bar acai smoothie shop,False,False,False,False,False,True,bayabaracaismoothieshop,,,,,,,False,26.0,Acquire,93.5,"Hi [Ops Director],
+
+Your 26-location health food operation with a 4.5-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Clover are exactly who this room is for.
+
+I'd love to hold a seat for Baya Bar - Acai & Smoothie Shop. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+bf85823c-c5bb-4b44-9b0b-3426bf2af023,Uncle Louie G,unclelouiegee.com,29,Clover,Brooklyn,,23,9,23,4.404761904761905,4.4,1330,21,1.0,0.391304347826087,Ice Cream Shop,$,Square,"Astoria, Bronx, Brooklyn",Square,unclelouiegee.com,uncle louie g,False,False,False,False,False,True,unclelouieg,,,,,,,False,23.0,Acquire,92.6,"Hi [Ops Director],
+
+Your 23-location ice cream operation with a 4.4-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for Uncle Louie G. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+3ef1faee-9722-4d16-b4b9-83b45a163c37,Matto Espresso,matto.com,25,Square,New York,,35,25,35,4.402857142857143,4.4,4194,35,1.0,0.7142857142857143,Coffee Shop,$,Square,"Brooklyn, New York",Square,matto.com,matto espresso,False,False,False,False,False,True,mattoespresso,,,,,,,False,35.0,Acquire,92.5,"Hi [Ops Director],
+
+Your 35-location coffee operation with a 4.4-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for Matto Espresso. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+3b728ff6-0d4f-48ae-95d3-0ce77dfb5b5a,maman,mamannyc.com,50,Toast,New York,,29,23,28,4.385185185185185,4.3,13005,27,0.9655172413793104,0.7931034482758621,Coffee Shop,$,,"Brooklyn, Long Island City, New York",Toast,mamannyc.com,maman,False,False,False,False,False,True,maman,,,,,,,False,29.0,Acquire,92.3,"Hi [Ops Director],
+
+Your 29-location coffee operation with a 4.4-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Toast are exactly who this room is for.
+
+I'd love to hold a seat for maman. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+03882ac5-ba2f-44b7-824e-ab9d1cb336b4,Moka & Co,mokanco.com,43,Square,Brooklyn,,17,15,17,4.673333333333333,4.7,5356,15,1.0,0.8823529411764706,Coffee Shop,$,Square,"Astoria, Brooklyn, New York",Square,mokanco.com,moka,False,False,False,False,False,True,moka,,,,,,,False,17.0,Acquire,92.2,"Hi [Ops Director],
+
+Your 17-location coffee operation with a 4.7-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for Moka & Co. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+c55ad25a-5055-4200-a8d6-05a4f5d533dc,Chef Driven Restaurant Group,chefdriven.com,16,Toast,New York,,17,15,17,4.611764705882353,4.7,46674,17,1.0,0.8823529411764706,French Restaurant,$$,Toast,New York,Toast,chefdriven.com,chef driven,False,False,False,False,False,True,chefdriven,,,,,,,False,17.0,Acquire,91.4,"Hi [Ops Director],
+
+Your 17-location french operation with a 4.6-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Toast are exactly who this room is for.
+
+I'd love to hold a seat for Chef Driven Restaurant Group. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+9c112a7e-a419-4a69-a8ee-f35587394859,NAYA,eatnaya.com,41,Toast,New York,,31,30,31,4.238709677419355,4.3,5434,31,1.0,0.967741935483871,Middle Eastern Restaurant,$,Toast,"Brooklyn, Long Island City, New York",Toast,eatnaya.com,naya,False,False,False,False,False,True,naya,,,,,,,False,31.0,Acquire,90.5,"Hi [Ops Director],
+
+Your 31-location middle eastern operation with a 4.2-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Toast are exactly who this room is for.
+
+I'd love to hold a seat for NAYA. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+f2f6d982-78c8-47f5-9572-bab42fa3ccc1,Halal Munchies,eathalalmunchies.com,38,Clover,Brooklyn,,17,15,17,4.54375,4.55,5522,16,1.0,0.8823529411764706,Halal Restaurant,$,,"Astoria, Bronx, Brooklyn",Clover,eathalalmunchies.com,halal munchies,False,False,False,False,False,True,halalmunchies,,,,,,,False,17.0,Acquire,90.5,"Hi [Ops Director],
+
+Your 17-location halal operation with a 4.5-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Clover are exactly who this room is for.
+
+I'd love to hold a seat for Halal Munchies. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+095ec6c4-494a-4d5e-b29c-3cfa4a389f19,Bora Bora Smoothie Cafe,boraborausa.com,39,Toast,Brooklyn,,15,13,15,4.728571428571429,4.8,3095,14,1.0,0.8666666666666667,Cafe,$,Toast,"Astoria, Bronx, Brooklyn",Toast,boraborausa.com,bora bora smoothie cafe,False,False,False,False,False,True,boraborasmoothiecafe,,,,,,,False,15.0,Acquire,90.4,"Hi [Ops Director],
+
+Your 15-location cafe operation with a 4.7-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Toast are exactly who this room is for.
+
+I'd love to hold a seat for Bora Bora Smoothie Cafe. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+9a19a0a0-19c2-440a-af5b-2f746d32621c,Blue Bottle Coffee,bluebottlecoffee.com,79,Square,New York,,25,18,25,4.232,4.3,10579,25,1.0,0.72,Coffee Shop,$,Square,"Brooklyn, New York",Square,bluebottlecoffee.com,blue bottle coffee,False,False,False,False,False,True,bluebottlecoffee,,,,,,,False,25.0,Acquire,90.4,"Hi [Ops Director],
+
+Your 25-location coffee operation with a 4.2-star reputation across thousands of reviews is exactly the kind of growth story we want in the room.
+
+On [Summit Date], 7shifts is hosting a closed-door NYC Hospitality Summit. 30 of the city's top independent operators, no vendors selling on stage, real conversations on labor, scheduling, and unit economics across multi-location growth. Operators on systems like Square are exactly who this room is for.
+
+I'd love to hold a seat for Blue Bottle Coffee. Worth a quick call to share details?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+c27bbe28-66a3-43a3-af97-01889e84ebc1,Union Square Hospitality Group,ushg.com,12,Toast,New York,,12,7,12,4.491666666666666,4.6,23571,12,1.0,0.5833333333333334,New American Restaurant,$$$,Toast,"Brooklyn, New York",Toast,ushg.com,union square,False,False,False,False,False,True,unionsquare,CRM-006,HTTPS://WWW.USHG.COM,Premium,12.0,2019-11-15,6.5,True,0.0,Advocate,89.8,"Hi [Ops Director],
+
+What Union Square Hospitality Group has built across its 12-location new american operation, with a 4.5-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 6+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+bacf8e72-16be-4a44-8a8a-d0e2ca12c7c6,Quality Branded,qualitybranded.com,10,Toast,New York,,10,10,10,4.42,4.4,18118,10,1.0,1.0,Italian Restaurant,$$$$,Toast,New York,Toast,qualitybranded.com,quality branded,False,False,False,False,False,True,qualitybranded,CRM-015,http://www.qualitybranded.com/,Premium,8.0,2020-04-10,6.1,True,2.0,Advocate,88.4,"Hi [Ops Director],
+
+What Quality Branded has built across its 10-location italian operation, with a 4.4-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 6+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+f3f05823-5ef6-49f2-a6c1-ee1ebb7ad0ac,STARR Restaurant Group,starr-restaurants.com,36,,New York,,9,9,9,4.344444444444445,4.4,19992,9,1.0,1.0,Restaurant,$$$,,New York,,starr-restaurants.com,starr,False,False,False,False,False,True,starr,CRM-012,starr-restaurant.com,Premium,5.0,2020-08-17,5.7,True,4.0,Advocate,77.5,"Hi [Ops Director],
+
+What STARR Restaurant Group has built across its 9-location restaurant operation, with a 4.3-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 5+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+139735af-193f-43bc-b80f-f75250da6208,TAO GROUP HOSPITALITY,taogroup.com,19,,New York,,15,12,15,4.08,4.1,18934,15,1.0,0.8,Bar,$$$,,New York,,taogroup.com,tao,False,False,False,False,False,True,tao,CRM-007,taogroup.com,Premium,6.0,2020-01-12,6.3,True,9.0,Advocate,75.3,"Hi [Ops Director],
+
+What TAO GROUP HOSPITALITY has built across its 15-location bar operation, with a 4.1-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 6+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+99b4b85e-3698-4bf1-880a-3ca23263e72c,Major Food Group,majorfood.com,31,Toast,New York,,11,10,11,4.345454545454545,4.3,11623,11,1.0,0.9090909090909092,Italian Restaurant,$$$$,Toast,"Brooklyn, New York",Toast,majorfood.com,major food,False,False,False,False,False,True,majorfood,CRM-002,majorfoods.com,Premium,4.0,2020-06-01,5.9,True,7.0,Advocate,74.4,"Hi [Ops Director],
+
+What Major Food Group has built across its 11-location italian operation, with a 4.3-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 5+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+8baf91b2-636a-4bff-b87e-8884ce109795,Jean-Georges Restaurants,jean-georges.com,23,Toast,New York,,28,14,27,4.135714285714285,4.3,14146,28,0.9642857142857144,0.5,Restaurant,$$$,,"New York, Queens",Toast,jean-georges.com,jean georges,False,False,False,False,False,True,jeangeorges,CRM-003,jean-georges.com,Premium,5.0,2019-09-10,6.7,True,23.0,Advocate,73.3,"Hi [Ops Director],
+
+What Jean-Georges Restaurants has built across its 28-location restaurant operation, with a 4.1-star reputation across thousands of reviews, is exactly the kind of operator the rest of NYC hospitality wants to learn from.
+
+On [Summit Date] we're hosting an invite-only Hospitality Summit in NYC. 30 of the city's top operators, and we'd love to have your voice at the table. Not a pitch event. A real conversation between peers on what scaling looks like in this market.
+
+Your perspective after 6+ years of partnership would carry real weight in the room. Can I hold a seat for you?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+45257de3-9a56-448d-b39a-c8c61d1f13b8,Westville,westville.com,11,Toast,New York,,11,10,11,4.563636363636364,4.5,10200,11,1.0,0.9090909090909092,American Restaurant,$$,Toast,"Brooklyn, Long Island City, New York",Toast,westville.com,westville,False,False,False,False,False,True,westville,CRM-022,Westville.com,Comp,1.0,2024-03-10,2.2,True,10.0,Expand,95.6,"Hi [Ops Director],
+
+It's been a strong 2+ years partnering with Westville. Given your 11-location american operation, this one is squarely for you. With 1 of your 11 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+7dcb88f8-f8be-419a-a275-cdd97d128aba,Friedman's,friedmansrestaurant.com,7,Toast,New York,,10,7,10,4.43,4.5,15540,10,1.0,0.7,Gluten Free Restaurant,$$,Toast,New York,Toast,friedmansrestaurant.com,friedman s,False,False,False,False,False,True,friedmans,CRM-023,friedmansrestaurant.com,Comp,1.0,2024-04-20,2.0,True,9.0,Expand,94.3,"Hi [Ops Director],
+
+It's been a strong 2+ years partnering with Friedman's. Given your 10-location gluten free operation, this one is squarely for you. With 1 of your 10 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+157d1620-aa03-4249-8a38-c96f1c411ea8,DIG,diginn.com,37,,New York,,28,20,28,4.342857142857143,4.35,12477,28,1.0,0.7142857142857143,American Restaurant,$,,"Brooklyn, New York",,diginn.com,dig,False,False,False,False,False,True,dig,CRM-021,diginn.com,Comp,1.0,2024-02-14,2.2,True,27.0,Expand,93.4,"Hi [Ops Director],
+
+It's been a strong 2+ years partnering with DIG. Given your 28-location american operation, this one is squarely for you. With 1 of your 28 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+fe9c6d5f-4953-4097-b6ea-9bba60901c82,Cafe Grumpy,cafegrumpy.com,11,Square,New York,,10,9,10,4.32,4.3,2891,10,1.0,0.9,Coffee Shop,$,Square,"Brooklyn, New York",Square,cafegrumpy.com,cafe grumpy,False,False,False,False,False,True,cafegrumpy,CRM-058,cafegrumpy.com,Essentials,4.0,2023-09-15,2.6,True,6.0,Expand,93.2,"Hi [Ops Director],
+
+It's been a strong 2+ years partnering with Cafe Grumpy. Given your 10-location coffee operation, this one is squarely for you. With 4 of your 10 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+00b41967-06d9-4c52-811d-a7df5f1d7cb2,Upside Pizza,upsidepizza.com,8,Toast,New York,,9,9,9,4.425,4.3,4312,8,1.0,1.0,Pizza Restaurant,$,Toast,"Brooklyn, New York",Toast,upsidepizza.com,upside pizza,False,False,False,False,False,True,upsidepizza,CRM-024,,Comp,1.0,2024-03-25,2.1,True,8.0,Expand,92.2,"Hi [Ops Director],
+
+It's been a strong 2+ years partnering with Upside Pizza. Given your 9-location pizza operation, this one is squarely for you. With 1 of your 9 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+58429984-93f2-4077-9972-25c3c1934c37,Birch Coffee,birchcoffee.com,15,Square,New York,,22,15,22,4.227272727272728,4.45,4915,22,1.0,0.6818181818181818,Coffee Shop,$,Toast,"Jackson Heights, Long Island City, New York",Toast,birchcoffee.com,birch coffee,False,False,False,False,False,True,birchcoffee,CRM-057,birchcoffee.com,Essentials,6.0,2021-10-05,4.6,True,16.0,Expand,87.3,"Hi [Ops Director],
+
+It's been a strong 4+ years partnering with Birch Coffee. Given your 22-location coffee operation, this one is squarely for you. With 6 of your 22 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+d4ed0db3-eac7-42d3-94a0-10be0a075976,Artichoke Basille's Pizza,artichokepizza.com,14,Clover,New York,,13,8,13,3.7076923076923074,4.2,17071,13,1.0,0.6153846153846154,Pizza Restaurant,$,Clover,"Astoria, Brooklyn, Jackson Heights",Clover,artichokepizza.com,artichoke basille s pizza,False,False,False,False,False,True,artichokebasillespizza,CRM-060,artichokepizza.com,Essentials,2.0,2022-08-30,3.7,True,11.0,Expand,87.1,"Hi [Ops Director],
+
+It's been a strong 3+ years partnering with Artichoke Basille's Pizza. Given your 13-location pizza operation, this one is squarely for you. With 2 of your 13 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+43bbc406-d369-4fcc-990b-6d6b26326694,Tacombi,tacombi.com,20,,New York,,12,10,12,4.372727272727273,4.4,16051,11,1.0,0.8333333333333334,Mexican Restaurant,$$,,"Brooklyn, New York, Queens",,tacombi.com,tacombi,False,False,False,False,False,True,tacombi,CRM-001,,Pro,2.0,2022-11-15,3.5,True,10.0,Expand,86.7,"Hi [Ops Director],
+
+It's been a strong 3+ years partnering with Tacombi. Given your 12-location mexican operation, this one is squarely for you. With 2 of your 12 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+9c41dc12-eaf3-479f-abea-9bc7a069d886,Xi'an Famous Foods 西安名吃,xianfoods.com,21,Toast,New York,,22,18,22,4.490909090909091,4.5,15957,22,1.0,0.8181818181818182,Chinese Restaurant,$,Toast,"Brooklyn, Flushing, Long Island City",Toast,xianfoods.com,xi an famous foods,False,False,False,False,False,True,xianfamousfoods,CRM-059,,Pro,6.0,2021-02-08,5.2,True,16.0,Expand,82.9,"Hi [Ops Director],
+
+It's been a strong 5+ years partnering with Xi'an Famous Foods 西安名吃. Given your 22-location chinese operation, this one is squarely for you. With 6 of your 22 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+8468720e-ebb6-42c2-93a0-195fa1e08658,Dos Toros Taqueria,dostoros.com,23,,New York,,26,20,26,4.480769230769231,4.6,23804,26,1.0,0.7692307692307693,Mexican Restaurant,$,,"Brooklyn, New York, Queens",,dostoros.com,dos toros taqueria,False,False,False,False,False,True,dostorostaqueria,CRM-020,,Pro,5.0,2021-04-15,5.1,True,21.0,Expand,82.8,"Hi [Ops Director],
+
+It's been a strong 5+ years partnering with Dos Toros Taqueria. Given your 26-location mexican operation, this one is squarely for you. With 5 of your 26 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+fbb73c50-449e-485f-886e-87bd2c293591,Bareburger,bareburger.com,29,Toast,New York,,19,9,19,4.410526315789474,4.4,29576,19,1.0,0.4736842105263157,Hamburger Restaurant,$$,,"Astoria, Brooklyn, Long Island City",Toast,bareburger.com,bareburger,False,False,False,False,False,True,bareburger,CRM-055,,Pro,5.0,2022-02-28,4.2,True,14.0,Expand,82.1,"Hi [Ops Director],
+
+It's been a strong 4+ years partnering with Bareburger. Given your 19-location hamburger operation, this one is squarely for you. With 5 of your 19 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"
+4272cdc9-2534-48b7-8c06-eabd24c39cb4,Luke's Lobster,lukeslobster.com,27,QU Beyond POS,New York,,16,9,16,4.373333333333333,4.3,8447,15,1.0,0.5625,Seafood Restaurant,$$,Toast,"Brooklyn, New York",Toast,lukeslobster.com,luke s lobster,False,False,False,False,False,True,lukeslobster,CRM-056,,Pro,4.0,2021-09-01,4.7,True,12.0,Expand,81.7,"Hi [Ops Director],
+
+It's been a strong 4+ years partnering with Luke's Lobster. Given your 16-location seafood operation, this one is squarely for you. With 4 of your 16 NYC locations live on 7shifts today, there's still real room to grow together.
+
+On [Summit Date], we're hosting an invite-only NYC Hospitality Summit. 30 of the city's top operators trading notes on labor, multi-unit scaling, and the operational playbooks that actually work. No pitches, just peers.
+
+I'd love to have you in the room and grab 15 minutes to walk through what's coming on the platform that's relevant for where you're heading. Can I hold a seat?
+
+Best,
+[AE Name]
+7shifts | NYC Team"

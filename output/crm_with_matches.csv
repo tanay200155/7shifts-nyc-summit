@@ -1,0 +1,61 @@
+company_id,company_name,domain,hq_address,plan_name,locations_in_7shifts,neighborhood,customer_since,account_manager,domain_norm,name_norm,customer_tenure_yrs,matched_account_id,match_method
+CRM-001,Tacombi,,30 West 24th Street New York NY 10010,Pro,2,,2022-11-15,,,tacombi,3.5,43bbc406-d369-4fcc-990b-6d6b26326694,name_exact
+CRM-020,Dos Toros Taqueria,,"137 Fourth Avenue, New York, NY 10003",Pro,5,,2021-04-15,,,dos toros taqueria,5.1,8468720e-ebb6-42c2-93a0-195fa1e08658,name_exact
+CRM-024,Upside Pizza,,"51 West 30th St., New York NY",Comp,1,,2024-03-25,,,upside pizza,2.1,00b41967-06d9-4c52-811d-a7df5f1d7cb2,name_exact
+CRM-006,Union Square Hospitality Group,HTTPS://WWW.USHG.COM,,Premium,12,,2019-11-15,,ushg.com,union square,6.5,c27bbe28-66a3-43a3-af97-01889e84ebc1,domain
+CRM-015,Quality Branded,http://www.qualitybranded.com/,,Premium,8,,2020-04-10,,qualitybranded.com,quality branded,6.1,bacf8e72-16be-4a44-8a8a-d0e2ca12c7c6,domain
+CRM-022,Westville,Westville.com,,Comp,1,,2024-03-10,,westville.com,westville,2.2,45257de3-9a56-448d-b39a-c8c61d1f13b8,domain
+CRM-037,Eataly NYC Operations,eataly.com/nyc,,Premium,3,,2020-11-15,,eataly.com,eataly,5.5,0d103ed6-97d1-4503-9e9d-c7c1133dba82,domain
+CRM-042,Russ & Daughters Group,www.russanddaughters.com,,Pro,3,,2021-05-15,,russanddaughters.com,russ daughters,5.0,9ffe0997-93ae-4a17-b73e-f3d124f0a0d5,domain
+CRM-054,Magnolia Bakery Group,,,Pro,4,,2021-11-20,,,magnolia bakery,4.5,c8645de4-db73-4172-895b-d69d1c77963c,name_exact
+CRM-055,Bare Burger,,,Pro,5,,2022-02-28,,,bare burger,4.2,fbb73c50-449e-485f-886e-87bd2c293591,name_compact
+CRM-056,Lukes Lobster,,,Pro,4,,2021-09-01,,,lukes lobster,4.7,4272cdc9-2534-48b7-8c06-eabd24c39cb4,name_compact
+CRM-059,Xian Famous Foods NYC,,,Pro,6,,2021-02-08,,,xian famous foods,5.2,9c41dc12-eaf3-479f-abea-9bc7a069d886,name_compact
+CRM-002,Major Food Group,majorfoods.com,,Premium,4,,2020-06-01,,majorfoods.com,major food,5.9,99b4b85e-3698-4bf1-880a-3ca23263e72c,name_exact
+CRM-012,STARR Restaurants NYC,starr-restaurant.com,,Premium,5,,2020-08-17,,starr-restaurant.com,starr,5.7,f3f05823-5ef6-49f2-a6c1-ee1ebb7ad0ac,name_exact
+CRM-003,Jean-Georges Restaurants,jean-georges.com,,Premium,5,,2019-09-10,,jean-georges.com,jean georges,6.7,8baf91b2-636a-4bff-b87e-8884ce109795,domain
+CRM-004,Momofuku,momofuku.com,,Pro,3,,2021-02-18,,momofuku.com,momofuku,5.2,,
+CRM-005,The Bagel Spot LLC,,,Essentials,2,,2022-09-05,,,bagel spot,3.7,,
+CRM-007,Tao Group Hospitality,taogroup.com,,Premium,6,,2020-01-12,,taogroup.com,tao,6.3,139735af-193f-43bc-b80f-f75250da6208,domain
+CRM-008,Cipriani Hospitality,cipriani.com,,Premium,5,,2019-09-10,,cipriani.com,cipriani,6.7,547d55a3-efcd-48ce-ac33-974cc404db04,domain
+CRM-009,Nobu Hospitality NYC,noburestaurants.com,,Premium,3,,2020-03-22,,noburestaurants.com,nobu,6.1,,
+CRM-010,EMM Group,emmgroup.net,,Pro,4,,2021-07-30,,emmgroup.net,emm,4.8,,
+CRM-011,Catch Hospitality Group,catchrestaurants.com,,Pro,2,,2022-04-01,,catchrestaurants.com,catch,4.1,c8e3668c-aba0-465b-bc92-28a3227637cd,domain
+CRM-013,Serafina Restaurant Group,serafinarestaurant.com,,Pro,4,,2021-03-20,,serafinarestaurant.com,serafina,5.1,e9d00dbb-4b21-4730-8035-b60aa1905ff1,domain
+CRM-014,B&B Hospitality Group,babonyc.com,,Pro,3,,2021-09-14,,babonyc.com,b b,4.6,,
+CRM-016,Gramercy Tavern Group,gramercytavernnyc.com,,Premium,3,,2020-05-20,,gramercytavernnyc.com,gramercy tavern,6.0,,
+CRM-017,Butter Group NYC,butterrestaurant.com,,Pro,2,,2022-07-19,,butterrestaurant.com,butter,3.8,ba9a9e79-64fa-4641-a863-76a05548d7ef,domain
+CRM-018,ABC Kitchen Group,abckitchennyc.com,,Pro,3,,2021-06-30,,abckitchennyc.com,abc kitchen,4.8,,
+CRM-019,Beauty & Essex Group,beautyandessex.com,,Pro,2,,2022-02-28,,beautyandessex.com,beauty essex,4.2,3409c7f9-b090-4ffa-8a84-c2e561d511dd,domain
+CRM-021,Dig Food Group,diginn.com,,Comp,1,,2024-02-14,,diginn.com,dig food,2.2,157d1620-aa03-4249-8a38-c96f1c411ea8,domain
+CRM-023,Friedman's,friedmansrestaurant.com,,Comp,1,,2024-04-20,,friedmansrestaurant.com,friedman s,2.0,7dcb88f8-f8be-419a-a275-cdd97d128aba,domain
+CRM-025,Ninth Street Espresso,,,Essentials,3,,2023-01-20,,,ninth street espresso,3.3,c24f7f68-48b0-4a02-9fa6-dc7f81b04663,name_exact
+CRM-026,Frankies Spuntino Group,,,Essentials,3,,2022-10-25,,,frankies spuntino,3.5,,
+CRM-027,Jack's Wife Freda,,,Essentials,3,,2023-03-28,,,jack s wife freda,3.1,c243b892-fc0f-46bd-9356-6b7ec39e2560,name_exact
+CRM-028,Aquagrill Hospitality,,,Essentials,1,,2023-09-02,,,aquagrill,2.7,,
+CRM-029,The Meatball Shop,,,Essentials,4,,2022-08-09,,,meatball shop,3.7,,
+CRM-030,Olmsted Group,,,Essentials,2,,2022-11-14,,,olmsted,3.5,,
+CRM-031,Lilia Restaurant Group,,,Essentials,1,,2023-06-03,,,lilia,2.9,,
+CRM-032,Oxalis Restaurant Group,,,Essentials,1,,2023-08-16,,,oxalis,2.7,,
+CRM-033,Punjabi Grocery & Deli Group,,,Comp,1,,2023-10-12,,,punjabi grocery deli,2.6,,
+CRM-034,Marlow & Sons Group,,,Essentials,3,,2022-04-29,,,marlow sons,4.0,,
+CRM-035,Joe's Pizza,joespizzanyc.com,,Pro,6,,2020-09-25,,joespizzanyc.com,joe s pizza,5.6,86930eab-2039-41a1-ae75-f1cc79c4c98d,domain
+CRM-036,Carmine's Restaurant Group,carminesnyc.com,,Pro,2,,2021-12-01,,carminesnyc.com,carmine s,4.4,,
+CRM-038,Two Hands NYC,twohandsnyc.com,,Essentials,2,,2023-04-18,,twohandsnyc.com,two hands,3.0,b4e570c7-b228-4a55-9784-202a46b6fa78,name_exact
+CRM-039,Crown Shy Group,crownshy.com,,Pro,2,,2021-09-01,,crownshy.com,crown shy,4.7,,
+CRM-040,Diner Bar NYC Group,dinerbarnyc.com,,Pro,3,,2021-02-28,,dinerbarnyc.com,diner bar,5.2,,
+CRM-041,Celestine Hospitality,celestinebk.com,,Essentials,1,,2023-07-22,,celestinebk.com,celestine,2.8,65086964-b408-4806-9f07-b8a92a0514d1,domain
+CRM-043,Via Carota Group,viacarota.com,,Essentials,2,,2022-08-10,,viacarota.com,via carota,3.7,ec9bbdf1-d2fb-4308-8839-0a7dcb517bf8,domain
+CRM-044,Don Angie Hospitality,donangienyc.com,,Essentials,1,,2023-05-12,,donangienyc.com,don angie,3.0,,
+CRM-045,Maison Premiere Group,maisonpremiere.com,,Pro,2,,2021-10-18,,maisonpremiere.com,maison premiere,4.5,85b3c7f9-8e84-421a-a3e6-fdc68f2e0b5b,domain
+CRM-046,The Smith Restaurant Group,thesmithnyc.com,,Pro,4,,2021-11-05,,thesmithnyc.com,smith,4.5,ac4ad89a-807d-4f8c-8bd4-bac0980a895c,fuzzy_tokens
+CRM-047,Pastis Hospitality,pastisnyc.com,,Pro,2,,2021-08-08,,pastisnyc.com,pastis,4.7,,
+CRM-048,Marta Restaurant Group,martamanhattan.com,,Pro,2,,2022-01-30,,martamanhattan.com,marta,4.3,,
+CRM-049,Kings County Restaurant Group,kingscountygroup.com,,Pro,3,,2021-07-21,,kingscountygroup.com,kings county,4.8,,
+CRM-050,Balthazar Brasserie,balthazar-ny.com,,Pro,2,,2021-05-10,,balthazar-ny.com,balthazar brasserie,5.0,,
+CRM-051,Claudette LLC,claudettenyc.com,,Essentials,1,,2023-07-14,,claudettenyc.com,claudette,2.8,,
+CRM-052,Rosemary's Hospitality,rosemarysnyc.com,,Essentials,2,,2023-02-11,,rosemarysnyc.com,rosemary s,3.2,a6e657c2-a384-412e-973f-a094ea25e9fb,domain
+CRM-053,Sunday in Brooklyn,sundayinbrooklyn.com,,Essentials,2,,2022-12-05,,sundayinbrooklyn.com,sunday in brooklyn,3.4,,
+CRM-057,Birch Coffee,birchcoffee.com,,Essentials,6,,2021-10-05,,birchcoffee.com,birch coffee,4.6,58429984-93f2-4077-9972-25c3c1934c37,domain
+CRM-058,Cafe Grumpy,cafegrumpy.com,,Essentials,4,,2023-09-15,,cafegrumpy.com,cafe grumpy,2.6,fe9c6d5f-4953-4097-b6ea-9bba60901c82,domain
+CRM-060,Artichoke Basille's Pizza,artichokepizza.com,,Essentials,2,,2022-08-30,,artichokepizza.com,artichoke basille s pizza,3.7,d4ed0db3-eac7-42d3-94a0-10be0a075976,domain
